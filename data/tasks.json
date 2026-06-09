@@ -1,0 +1,38 @@
+[
+  {
+    "id": "task_001",
+    "title": "Review access matrix for ERP module",
+    "projectId": "proj_001",
+    "assigneeId": "usr_002",
+    "dueDate": "2026-07-10",
+    "priority": "high",
+    "status": "in-progress"
+  },
+  {
+    "id": "task_002",
+    "title": "Prepare warehouse user acceptance checklist",
+    "projectId": "proj_002",
+    "assigneeId": "usr_002",
+    "dueDate": "2026-07-18",
+    "priority": "medium",
+    "status": "todo"
+  },
+  {
+    "id": "task_003",
+    "title": "Collect HR workflow requirements",
+    "projectId": "proj_003",
+    "assigneeId": "usr_003",
+    "dueDate": "2026-07-24",
+    "priority": "medium",
+    "status": "todo"
+  },
+  {
+    "id": "task_004",
+    "title": "Publish internal training schedule",
+    "projectId": "proj_001",
+    "assigneeId": "usr_003",
+    "dueDate": "2026-07-05",
+    "priority": "low",
+    "status": "done"
+  }
+]

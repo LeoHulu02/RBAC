@@ -1,0 +1,38 @@
+[
+  {
+    "id": "usr_001",
+    "username": "admin",
+    "password": "admin123",
+    "name": "Ahmad Fauzi",
+    "email": "ahmad.fauzi@abg.co.id",
+    "role": "admin",
+    "department": "IT & Systems",
+    "avatar": null,
+    "isActive": true,
+    "createdAt": "2024-01-15"
+  },
+  {
+    "id": "usr_002",
+    "username": "employee",
+    "password": "emp123",
+    "name": "Budi Santoso",
+    "email": "budi.santoso@abg.co.id",
+    "role": "employee",
+    "department": "Operations",
+    "avatar": null,
+    "isActive": true,
+    "createdAt": "2024-03-10"
+  },
+  {
+    "id": "usr_003",
+    "username": "sari",
+    "password": "sari123",
+    "name": "Sari Indah Lestari",
+    "email": "sari.lestari@abg.co.id",
+    "role": "employee",
+    "department": "Human Resources",
+    "avatar": null,
+    "isActive": true,
+    "createdAt": "2024-05-20"
+  }
+]

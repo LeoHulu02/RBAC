@@ -1,0 +1,50 @@
+[
+  {
+    "key": "dashboard.view",
+    "label": "View Dashboard",
+    "description": "Access to the main dashboard page.",
+    "category": "Dashboard"
+  },
+  {
+    "key": "user.manage",
+    "label": "Manage Users",
+    "description": "Create, edit, and deactivate user accounts.",
+    "category": "User Management"
+  },
+  {
+    "key": "project.manage",
+    "label": "Manage Projects",
+    "description": "Create, edit, delete, and assign projects.",
+    "category": "Projects"
+  },
+  {
+    "key": "project.view",
+    "label": "View Projects",
+    "description": "Read-only access to assigned projects.",
+    "category": "Projects"
+  },
+  {
+    "key": "finance.view",
+    "label": "View Finance",
+    "description": "View financial reports and budget summaries.",
+    "category": "Finance"
+  },
+  {
+    "key": "permission.manage",
+    "label": "Manage Permissions",
+    "description": "Assign and modify role permissions.",
+    "category": "System"
+  },
+  {
+    "key": "task.view",
+    "label": "View Tasks",
+    "description": "View own assigned tasks.",
+    "category": "Tasks"
+  },
+  {
+    "key": "audit.view",
+    "label": "View Audit Log",
+    "description": "Access system audit trail and activity logs.",
+    "category": "System"
+  }
+]

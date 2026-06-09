@@ -1,0 +1,23 @@
+[
+  {
+    "id": "role_admin",
+    "name": "admin",
+    "label": "Administrator",
+    "description": "Full system access including user management, finance, and permissions.",
+    "permissions": [
+      "dashboard.view",
+      "user.manage",
+      "project.manage",
+      "finance.view",
+      "permission.manage",
+      "audit.view"
+    ]
+  },
+  {
+    "id": "role_employee",
+    "name": "employee",
+    "label": "Employee",
+    "description": "Limited access to personal projects and tasks only.",
+    "permissions": ["dashboard.view", "project.view", "task.view"]
+  }
+]

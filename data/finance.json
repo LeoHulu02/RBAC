@@ -1,0 +1,16 @@
+[
+  {
+    "period": "Q1 2026",
+    "revenue": 325000000,
+    "expenses": 218000000,
+    "netProfit": 107000000,
+    "budgetUtilization": 67
+  },
+  {
+    "period": "Q2 2026",
+    "revenue": 382500000,
+    "expenses": 246500000,
+    "netProfit": 136000000,
+    "budgetUtilization": 72
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "log_001",
+    "actor": "Ahmad Fauzi",
+    "action": "Updated role permission matrix",
+    "target": "RBAC Settings",
+    "timestamp": "2026-06-09T08:42:00.000Z",
+    "severity": "warning"
+  },
+  {
+    "id": "log_002",
+    "actor": "Budi Santoso",
+    "action": "Completed warehouse checklist draft",
+    "target": "Warehouse Digitalization",
+    "timestamp": "2026-06-08T14:16:00.000Z",
+    "severity": "success"
+  },
+  {
+    "id": "log_003",
+    "actor": "System",
+    "action": "Daily dashboard report generated",
+    "target": "Dashboard",
+    "timestamp": "2026-06-08T09:00:00.000Z",
+    "severity": "info"
+  }
+]

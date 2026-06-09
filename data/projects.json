@@ -1,0 +1,35 @@
+[
+  {
+    "id": "proj_001",
+    "name": "ERP System Upgrade",
+    "client": "PT. Aine Berkarya Group",
+    "status": "active",
+    "priority": "high",
+    "assignedTo": ["usr_002", "usr_003"],
+    "budget": 150000000,
+    "deadline": "2026-12-31",
+    "progress": 45
+  },
+  {
+    "id": "proj_002",
+    "name": "Warehouse Digitalization",
+    "client": "Operations Division",
+    "status": "active",
+    "priority": "medium",
+    "assignedTo": ["usr_002"],
+    "budget": 87500000,
+    "deadline": "2026-10-15",
+    "progress": 68
+  },
+  {
+    "id": "proj_003",
+    "name": "HR Policy Portal",
+    "client": "Human Resources",
+    "status": "on-hold",
+    "priority": "low",
+    "assignedTo": ["usr_003"],
+    "budget": 42000000,
+    "deadline": "2026-11-20",
+    "progress": 30
+  }
+]
